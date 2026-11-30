@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-11-29T18:16:42.309Z",
+  "checkedAt": "2026-11-30T00:29:29.308Z",
   "source": {
     "name": "Royal Irrigation Department SWOC key-station telemetry",
     "url": "https://swoc.rid.go.th/webservice/keystation/getKeyStationGeoJson.ashx",
@@ -29,20 +29,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.818668365478516,
       "longitude": 99.86474609375,
-      "waterLevelMeters": 2.95,
+      "waterLevelMeters": 2.91,
       "previousWaterLevelMeters": 2.94,
       "bankLevelMeters": 9,
-      "dischargeCubicMetersPerSecond": 243,
-      "dischargeCapacityPercent": 36.18,
+      "dischargeCubicMetersPerSecond": 237.4,
+      "dischargeCapacityPercent": 35.76,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.05 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.09 ม.",
       "agency": "กรมชลประทาน",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-11-29 22:00 น.",
-        "iso": "2026-11-29T15:00:00.000Z",
-        "quality": "stale",
-        "ageMinutes": 197
+        "raw": "2026-11-30 06:00 น.",
+        "iso": "2026-11-29T23:00:00.000Z",
+        "quality": "current",
+        "ageMinutes": 89
       }
     },
     {
@@ -57,20 +57,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.81866,
       "longitude": 99.86508,
-      "waterLevelMeters": 2.9,
-      "previousWaterLevelMeters": 2.9,
+      "waterLevelMeters": 2.77,
+      "previousWaterLevelMeters": 2.77,
       "bankLevelMeters": 9.56,
       "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 29.41,
+      "dischargeCapacityPercent": 27.94,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.66 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.79 ม.",
       "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-11-30 01:00 น.",
-        "iso": "2026-11-29T18:00:00.000Z",
+        "raw": "2026-11-30 07:10 น.",
+        "iso": "2026-11-30T00:10:00.000Z",
         "quality": "current",
-        "ageMinutes": 17
+        "ageMinutes": 19
       }
     }
   ],
