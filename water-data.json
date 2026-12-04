@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-03T10:43:41.804Z",
+  "checkedAt": "2026-12-04T07:16:25.959Z",
   "source": {
     "name": "Royal Irrigation Department SWOC key-station telemetry",
     "url": "https://swoc.rid.go.th/webservice/keystation/getKeyStationGeoJson.ashx",
@@ -29,20 +29,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.818668365478516,
       "longitude": 99.86474609375,
-      "waterLevelMeters": 2.87,
-      "previousWaterLevelMeters": 2.87,
+      "waterLevelMeters": 2.8,
+      "previousWaterLevelMeters": 2.81,
       "bankLevelMeters": 9,
-      "dischargeCubicMetersPerSecond": 231.8,
-      "dischargeCapacityPercent": 35.34,
+      "dischargeCubicMetersPerSecond": 222,
+      "dischargeCapacityPercent": 34.6,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.13 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.20 ม.",
       "agency": "กรมชลประทาน",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-03 17:00 น.",
-        "iso": "2026-12-03T10:00:00.000Z",
+        "raw": "2026-12-04 13:00 น.",
+        "iso": "2026-12-04T06:00:00.000Z",
         "quality": "current",
-        "ageMinutes": 44
+        "ageMinutes": 76
       }
     },
     {
@@ -57,20 +57,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.81866,
       "longitude": 99.86508,
-      "waterLevelMeters": 2.76,
-      "previousWaterLevelMeters": 2.77,
+      "waterLevelMeters": 2.68,
+      "previousWaterLevelMeters": 2.69,
       "bankLevelMeters": 9.56,
       "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 27.91,
+      "dischargeCapacityPercent": 27.04,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.80 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.88 ม.",
       "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-03 17:30 น.",
-        "iso": "2026-12-03T10:30:00.000Z",
+        "raw": "2026-12-04 14:00 น.",
+        "iso": "2026-12-04T07:00:00.000Z",
         "quality": "current",
-        "ageMinutes": 14
+        "ageMinutes": 16
       }
     }
   ],
