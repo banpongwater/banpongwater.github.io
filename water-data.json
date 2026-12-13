@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-12T08:57:43.631Z",
+  "checkedAt": "2026-12-13T01:04:06.399Z",
   "source": {
     "name": "Royal Irrigation Department SWOC key-station telemetry",
     "url": "https://swoc.rid.go.th/webservice/keystation/getKeyStationGeoJson.ashx",
@@ -29,20 +29,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.818668365478516,
       "longitude": 99.86474609375,
-      "waterLevelMeters": 3.32,
-      "previousWaterLevelMeters": 3.3,
+      "waterLevelMeters": 2.87,
+      "previousWaterLevelMeters": 2.9,
       "bankLevelMeters": 9,
-      "dischargeCubicMetersPerSecond": 302.8,
-      "dischargeCapacityPercent": 40.08,
+      "dischargeCubicMetersPerSecond": 231.8,
+      "dischargeCapacityPercent": 35.34,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 5.68 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.13 ม.",
       "agency": "กรมชลประทาน",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-12 15:00 น.",
-        "iso": "2026-12-12T08:00:00.000Z",
+        "raw": "2026-12-13 07:00 น.",
+        "iso": "2026-12-13T00:00:00.000Z",
         "quality": "current",
-        "ageMinutes": 58
+        "ageMinutes": 64
       }
     },
     {
@@ -57,20 +57,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.81866,
       "longitude": 99.86508,
-      "waterLevelMeters": 3.23,
-      "previousWaterLevelMeters": 3.23,
+      "waterLevelMeters": 2.75,
+      "previousWaterLevelMeters": 2.76,
       "bankLevelMeters": 9.56,
       "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 32.88,
+      "dischargeCapacityPercent": 27.82,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.33 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.81 ม.",
       "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-12 15:40 น.",
-        "iso": "2026-12-12T08:40:00.000Z",
+        "raw": "2026-12-13 07:50 น.",
+        "iso": "2026-12-13T00:50:00.000Z",
         "quality": "current",
-        "ageMinutes": 18
+        "ageMinutes": 14
       }
     }
   ],
