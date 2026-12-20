@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-20T02:20:51.513Z",
+  "checkedAt": "2026-12-20T08:37:27.978Z",
   "source": {
     "name": "Royal Irrigation Department SWOC key-station telemetry",
     "url": "https://swoc.rid.go.th/webservice/keystation/getKeyStationGeoJson.ashx",
@@ -29,20 +29,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.818668365478516,
       "longitude": 99.86474609375,
-      "waterLevelMeters": 3.26,
+      "waterLevelMeters": 3.21,
       "previousWaterLevelMeters": 3.23,
       "bankLevelMeters": 9,
-      "dischargeCubicMetersPerSecond": 292.9,
-      "dischargeCapacityPercent": 39.45,
+      "dischargeCubicMetersPerSecond": 284.65,
+      "dischargeCapacityPercent": 38.92,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 5.74 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 5.79 ม.",
       "agency": "กรมชลประทาน",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-20 08:00 น.",
-        "iso": "2026-12-20T01:00:00.000Z",
+        "raw": "2026-12-20 14:00 น.",
+        "iso": "2026-12-20T07:00:00.000Z",
         "quality": "current",
-        "ageMinutes": 81
+        "ageMinutes": 97
       }
     },
     {
@@ -57,20 +57,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.81866,
       "longitude": 99.86508,
-      "waterLevelMeters": 3.18,
-      "previousWaterLevelMeters": 3.17,
+      "waterLevelMeters": 3.09,
+      "previousWaterLevelMeters": 3.1,
       "bankLevelMeters": 9.56,
       "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 32.31,
+      "dischargeCapacityPercent": 31.42,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.38 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.47 ม.",
       "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-20 09:00 น.",
-        "iso": "2026-12-20T02:00:00.000Z",
+        "raw": "2026-12-20 15:20 น.",
+        "iso": "2026-12-20T08:20:00.000Z",
         "quality": "current",
-        "ageMinutes": 21
+        "ageMinutes": 17
       }
     }
   ],
