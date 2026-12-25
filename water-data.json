@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-24T21:57:48.288Z",
+  "checkedAt": "2026-12-25T02:22:16.180Z",
   "source": {
     "name": "Royal Irrigation Department SWOC key-station telemetry",
     "url": "https://swoc.rid.go.th/webservice/keystation/getKeyStationGeoJson.ashx",
@@ -29,20 +29,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.818668365478516,
       "longitude": 99.86474609375,
-      "waterLevelMeters": 2.39,
-      "previousWaterLevelMeters": 2.4,
+      "waterLevelMeters": 2.3,
+      "previousWaterLevelMeters": 2.3,
       "bankLevelMeters": 9,
-      "dischargeCubicMetersPerSecond": 164.6,
-      "dischargeCapacityPercent": 28.46,
+      "dischargeCubicMetersPerSecond": 152,
+      "dischargeCapacityPercent": 27.49,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.61 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.70 ม.",
       "agency": "กรมชลประทาน",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-24 22:00 น.",
-        "iso": "2026-12-24T15:00:00.000Z",
-        "quality": "stale",
-        "ageMinutes": 418
+        "raw": "2026-12-25 08:00 น.",
+        "iso": "2026-12-25T01:00:00.000Z",
+        "quality": "current",
+        "ageMinutes": 82
       }
     },
     {
@@ -57,20 +57,20 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.81866,
       "longitude": 99.86508,
-      "waterLevelMeters": 2.23,
-      "previousWaterLevelMeters": 2.23,
+      "waterLevelMeters": 2.2,
+      "previousWaterLevelMeters": 2.2,
       "bankLevelMeters": 9.56,
       "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 22.24,
+      "dischargeCapacityPercent": 21.96,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 7.33 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 7.36 ม.",
       "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-25 04:40 น.",
-        "iso": "2026-12-24T21:40:00.000Z",
+        "raw": "2026-12-25 09:10 น.",
+        "iso": "2026-12-25T02:10:00.000Z",
         "quality": "current",
-        "ageMinutes": 18
+        "ageMinutes": 12
       }
     }
   ],
