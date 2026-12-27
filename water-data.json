@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-26T22:46:57.634Z",
+  "checkedAt": "2026-12-27T02:00:09.823Z",
   "source": {
     "name": "Royal Irrigation Department SWOC key-station telemetry",
     "url": "https://swoc.rid.go.th/webservice/keystation/getKeyStationGeoJson.ashx",
@@ -18,34 +18,6 @@
   ],
   "stations": [
     {
-      "stationId": 709,
-      "thaiWaterId": 709,
-      "stationCode": "RAJ002",
-      "role": "สถานีในอำเภอบ้านโป่ง",
-      "name": "บ้านโป่ง",
-      "province": "ราชบุรี",
-      "district": "บ้านโป่ง",
-      "basin": "ลุ่มน้ำแม่กลอง",
-      "river": "แม่น้ำแม่กลอง",
-      "latitude": 13.81866,
-      "longitude": 99.86508,
-      "waterLevelMeters": 2.87,
-      "previousWaterLevelMeters": 2.88,
-      "bankLevelMeters": 9.56,
-      "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 29.04,
-      "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.69 ม.",
-      "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
-      "dataSource": "ThaiWater",
-      "measuredAt": {
-        "raw": "2026-12-27 05:30 น.",
-        "iso": "2026-12-26T22:30:00.000Z",
-        "quality": "current",
-        "ageMinutes": 17
-      }
-    },
-    {
       "stationId": 832066,
       "thaiWaterId": 832066,
       "stationCode": "K.55A",
@@ -57,20 +29,48 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.818668365478516,
       "longitude": 99.86474609375,
-      "waterLevelMeters": 2.43,
-      "previousWaterLevelMeters": 2.46,
+      "waterLevelMeters": 2.84,
+      "previousWaterLevelMeters": 2.9,
       "bankLevelMeters": 9,
-      "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 28.9,
+      "dischargeCubicMetersPerSecond": 227.6,
+      "dischargeCapacityPercent": 33.33,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.57 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.16 ม.",
       "agency": "กรมชลประทาน",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2026-12-26 23:00 น.",
-        "iso": "2026-12-26T16:00:00.000Z",
-        "quality": "stale",
-        "ageMinutes": 407
+        "raw": "2026-12-27 08:00 น.",
+        "iso": "2026-12-27T01:00:00.000Z",
+        "quality": "current",
+        "ageMinutes": 60
+      }
+    },
+    {
+      "stationId": 709,
+      "thaiWaterId": 709,
+      "stationCode": "RAJ002",
+      "role": "สถานีในอำเภอบ้านโป่ง",
+      "name": "บ้านโป่ง",
+      "province": "ราชบุรี",
+      "district": "บ้านโป่ง",
+      "basin": "ลุ่มน้ำแม่กลอง",
+      "river": "แม่น้ำแม่กลอง",
+      "latitude": 13.81866,
+      "longitude": 99.86508,
+      "waterLevelMeters": 2.71,
+      "previousWaterLevelMeters": 2.71,
+      "bankLevelMeters": 9.56,
+      "dischargeCubicMetersPerSecond": null,
+      "dischargeCapacityPercent": 27.3,
+      "ridStatusCode": null,
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.85 ม.",
+      "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
+      "dataSource": "ThaiWater",
+      "measuredAt": {
+        "raw": "2026-12-27 08:40 น.",
+        "iso": "2026-12-27T01:40:00.000Z",
+        "quality": "current",
+        "ageMinutes": 20
       }
     }
   ],
