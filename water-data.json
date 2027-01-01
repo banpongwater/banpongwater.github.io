@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-31T19:04:56.247Z",
+  "checkedAt": "2027-01-01T00:24:48.760Z",
   "source": {
     "name": "Royal Irrigation Department SWOC key-station telemetry",
     "url": "https://swoc.rid.go.th/webservice/keystation/getKeyStationGeoJson.ashx",
@@ -42,7 +42,7 @@
         "raw": "2026-12-29 14:00 น.",
         "iso": "2026-12-29T07:00:00.000Z",
         "quality": "stale",
-        "ageMinutes": 3605
+        "ageMinutes": 3925
       }
     },
     {
@@ -57,18 +57,18 @@
       "river": "แม่น้ำแม่กลอง",
       "latitude": 13.81866,
       "longitude": 99.86508,
-      "waterLevelMeters": 3.02,
-      "previousWaterLevelMeters": 3.02,
+      "waterLevelMeters": 2.9,
+      "previousWaterLevelMeters": 2.9,
       "bankLevelMeters": 9.56,
       "dischargeCubicMetersPerSecond": null,
-      "dischargeCapacityPercent": 30.64,
+      "dischargeCapacityPercent": 29.32,
       "ridStatusCode": null,
-      "ridTrend": "ต่ำกว่าตลิ่ง 6.54 ม.",
+      "ridTrend": "ต่ำกว่าตลิ่ง 6.66 ม.",
       "agency": "สถาบันสารสนเทศทรัพยากรน้ำ (องค์การมหาชน)",
       "dataSource": "ThaiWater",
       "measuredAt": {
-        "raw": "2027-01-01 01:50 น.",
-        "iso": "2026-12-31T18:50:00.000Z",
+        "raw": "2027-01-01 07:10 น.",
+        "iso": "2027-01-01T00:10:00.000Z",
         "quality": "current",
         "ageMinutes": 15
       }
